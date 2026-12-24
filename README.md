@@ -10,6 +10,14 @@
 
 A one-page A4 resume with a small square photo for agriculture and agritech professionals. A soft dusty-pink rail on the left holds soil and crop tools, certifications, languages and interests, while the main column lists work experience, education and field and farm projects, each project with a line for the field trial: crop, area and yield gain. Hide the photo and the header closes up on its own. Warm charcoal text, one accent colour, easy for applicant tracking systems.
 
+## Who this is for
+
+A one-page A4 resume with a small square photo for agriculture and agritech professionals.
+
+## Keywords
+
+Harvest resume template, Harvest resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
